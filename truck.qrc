@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/img">
+        <file>package.png</file>
+        <file>post_office.png</file>
+        <file>truck_with_package.png</file>
+        <file>truck_empty.png</file>
+    </qresource>
+</RCC>
